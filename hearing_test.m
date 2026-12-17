@@ -72,7 +72,7 @@ header_names = ...
     {
     'Ear';
     'Freq';
-    'dB SPL'
+    'dB HL'
     'Repeat';
     'Choice';
     'Latency';
