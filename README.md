@@ -1,5 +1,5 @@
 # PureToneAudiogram
-A MATLAB script for conducting automated hearing test using pure tones. 
+A MATLAB script as well Python3 script for conducting automated hearing test using pure tones. 
 The script outputs Pure Tone Audiogram plots along with log file, results tabulation file.  
 
 Please note, I do not have artificial ear and sound level meter equipment to calibrate the intensities used in this test. 
